@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+    <style>
+        body{
+            display: flex;
+            width: 90%;
+            margin: 0 auto;
+            justify-content: center;
+            gap: 15px;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+        div{
+            outline: 1px solid #888;
+            width: 200px;
+            margin: 0,5em auto;
+        }
+        p{
+            width: 50%;
+        }
+        .destaque{
+            background-color: yellow;
+        }
+        .div1 .destaque{
+            transition: all 0.3s ease-in-out;
+            transform: translate(50%);
+        }
+        .destaque:hover{
+            transition: all 1.0s ease-in-out;
+            transform: translate(100px, 50px);
+        }
+        .div2 .destaque{
+            transition: all 0.3s ease-in-out;
+            position: relative;
+            left: 50px;
+        }
+        .div3 .destaque{
+            transform: rotate(30deg);
+        }
+        .div4 .destaque{
+            transform: scale(1.5, 2.0)
+        }
+        .div5 .destaque{
+            transform: skewY(45deg)
+        }
+        .div6 .destaque{
+            transform: translate(0) rotate(45deg);
+            transform-origin: 50% 50%;
+        }
+        .div7 .destaque{
+            transform: rotate(150px) translate(0);
+            transform-origin: 0 100%;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <div class="div1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+
+    <div class="div2">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+
+    <div class="div3">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+    <div class="div4">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+    <div class="div5">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+    <div class="div6">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+    <div class="div7">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, amet.</p>
+
+        <p class="destaque">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatem.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, reprehenderit!</p>
+    </div>
+</body>
+</html>
